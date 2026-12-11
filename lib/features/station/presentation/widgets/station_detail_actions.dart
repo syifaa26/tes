@@ -30,7 +30,7 @@ class _StationDetailActionsState extends State<StationDetailActions> {
   }
 
   @override
-  Widget build(BuildContext context) => Column(
+  Widget build(BuildContext context) => Row(
     mainAxisAlignment: MainAxisAlignment.spaceAround,
     children: [
       Row(children: [
@@ -66,7 +66,7 @@ class _StationDetailActionsState extends State<StationDetailActions> {
 
       ]),
       
-      Row(children: [
+      Column(children: [
       const Padding(padding: EdgeInsets.only(bottom: 4)),
       Wrap(
         alignment: WrapAlignment.center,
