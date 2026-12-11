@@ -1,0 +1,12 @@
+Katalog lokasi SPBU Q-Fuel
+
+Data lokasi © kontributor OpenStreetMap, melalui basis data turunan PetaBBM.
+Lisensi katalog: Open Database License (ODbL) 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+https://petabbm.id/sumber-data
+
+Ekstrak katalog lengkap versi aplikasi tersedia dalam assets/data/stations.json
+dan dapat disalin sebagai JSON dari halaman Daftar SPBU.
+Katalog awal terbatas; pemeriksaan sumber daring bukan verifikasi lapangan.
+Notice ini berlaku untuk katalog lokasi, bukan data pribadi pengguna.

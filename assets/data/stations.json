@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "catalog_version": 1,
+  "city": "Balikpapan",
+  "checked_on": "2026-11-23",
+  "verification": "Pemeriksaan sumber daring; belum verifikasi lapangan. Katalog awal terbatas, bukan seluruh SPBU kota.",
+  "attribution": "© kontributor OpenStreetMap; ekstrak lokasi melalui PetaBBM. ODbL-1.0.",
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "copyright": "https://www.openstreetmap.org/copyright",
+  "upstream": "https://petabbm.id/unduh/spbu-odbl.geojson",
+  "stations": [
+    {
+      "id": "osm-way-573408974",
+      "code": null,
+      "name": "SPBU Pertamina MT Haryono",
+      "address": "Kecamatan Balikpapan Selatan, Kota Balikpapan, Kalimantan Timur",
+      "city": "Balikpapan",
+      "latitude": -1.26492,
+      "longitude": 116.85959,
+      "source": "https://petabbm.id/spbu/5476-spbu-pertamina-mt-haryono",
+      "osm_source": "https://www.openstreetmap.org/way/573408974",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "osm-way-338921154",
+      "code": null,
+      "name": "SPBU Kilo 4",
+      "address": "Kecamatan Balikpapan Utara, Kota Balikpapan, Kalimantan Timur",
+      "city": "Balikpapan",
+      "latitude": -1.21727,
+      "longitude": 116.85279,
+      "source": "https://petabbm.id/spbu/5480-spbu-kilo-4",
+      "osm_source": "https://www.openstreetmap.org/way/338921154",
+      "verified_at": "2026-11-23"
+    }
+  ]
+}
